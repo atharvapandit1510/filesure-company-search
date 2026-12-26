@@ -17,7 +17,10 @@ A small custom matcher replaces Fuse.js so ranking and false positives are predi
 ## Limits
 No match highlighting or shareable URLs. UI lives mostly in `main.tsx`. Fonts come from Google Fonts.
 
-## GitHub
-`git init && git add . && git commit -m "Company search"`, create an empty repo, then
-`git remote add origin <url> && git push -u origin HEAD`
+## Live page
 
+https://filesure-company-search-pi-ruby.vercel.app/
+
+## GitHub repository
+
+Public repository: https://github.com/atharvapandit1510/filesure-company-search
